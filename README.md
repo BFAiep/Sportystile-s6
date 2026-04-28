@@ -4,22 +4,6 @@
 
 ---
 
-## 📋 Tabla de Contenidos
-- [Descripción del Proyecto](#-descripción-del-proyecto)
-- [Objetivo](#-objetivo)
-- [Tecnologías Utilizadas](#-tecnologías-utilizadas)
-- [Estructura del Proyecto](#-estructura-del-proyecto)
-- [Flujo de Autenticación con Auth0](#-flujo-de-autenticación-con-auth0)
-- [Proceso de Selección de Productos](#-proceso-de-selección-de-productos)
-- [Protección de la Sesión con Session Storage](#-protección-de-la-sesión-con-session-storage)
-- [Validaciones Aplicadas](#-validaciones-aplicadas)
-- [Buenas Prácticas de Seguridad](#-buenas-prácticas-de-seguridad)
-- [Cómo Ejecutar el Proyecto](#-cómo-ejecutar-el-proyecto)
-- [Evidencias Sugeridas](#-evidencias-sugeridas)
-- [Conclusión](#-conclusión)
-
----
-
 ## 📖 Descripción del Proyecto
 
 **SportyStyle** es una aplicación web front-end que simula una tienda virtual de ropa y accesorios deportivos. Los usuarios pueden:
@@ -72,7 +56,7 @@ sportystyle/
 │ └── 🍼 accesorio.jpg # Imagen de accesorio deportivo
 └── 📄 README.md # Documentación del proyecto
 
-Características implementadas:
+## Características implementadas:
 
 ✅ Delegación completa del manejo de autenticación al SDK cliente de Auth0.
 ✅ Sin manejo manual de tokens JWT, cumpliendo con las buenas prácticas.
@@ -81,7 +65,7 @@ Características implementadas:
 ✅ Soporte para múltiples proveedores (Google, GitHub, etc.)
 
 
-🛒 Proceso de Selección de Productos
+## 🛒 Proceso de Selección de Productos
 La tienda presenta un catálogo con 3 productos distribuidos en 3 categorías:
 
 Categoría	                   Producto	                Precio
@@ -89,7 +73,7 @@ Categoría	                   Producto	                Precio
 👖 Pantalones deportivos	   Pantalón Runner Flex	    $19.990
 🍼 Accesorios de deporte	   Botella Sport 1L	        $9.990
 
-Funcionalidades del carrito:
+## Funcionalidades del carrito:
 
 ✅ Agregar productos con un solo clic.
 ✅ Incremento automático de cantidad si el producto ya existe.
@@ -102,10 +86,10 @@ Funcionalidades del carrito:
 * Subtotal por producto
 * Total general de la compra
 
-💾 Protección de la Sesión con Session Storage
+## 💾 Protección de la Sesión con Session Storage
 Session Storage se utiliza para almacenar temporalmente los productos del carrito mientras la sesión del navegador permanece activa.
 
-Ventajas implementadas:
+## Ventajas implementadas:
 
 ✅ Persistencia durante la navegación: El usuario no pierde su selección al recargar la página.
 ✅ Aislamiento por pestaña: Cada pestaña del navegador tiene su propio carrito.
@@ -117,8 +101,7 @@ sessionStorage.removeItem("cart");
 // 2. Cuando finaliza la compra exitosamente
 sessionStorage.removeItem("cart");
 
-
-Características de las validaciones:
+## Características de las validaciones:
 
 ✅ Feedback inmediato con mensajes de error visibles.
 ✅ Prevención de envío hasta que todos los campos sean válidos.
@@ -126,7 +109,7 @@ Características de las validaciones:
 ✅ Experiencia de usuario mejorada con validación en tiempo real.
 
 
-🔒 Buenas Prácticas de Seguridad Aplicadas
+## 🔒 Buenas Prácticas de Seguridad Aplicadas
 
 Práctica	                Implementación
 Autenticación segura	    Uso de Auth0 como proveedor de identidad
@@ -137,7 +120,7 @@ Limpieza de datos	        Eliminación al cerrar sesión o completar compra
 HTTPS recomendado	        Configuración para entorno de producción
 
 
-🚀 Cómo Ejecutar el Proyecto
+## 🚀 Cómo Ejecutar el Proyecto
 
 Requisitos previos
 
@@ -145,11 +128,11 @@ Requisitos previos
 * Cuenta en Auth0 (plan gratuito)
 * Visual Studio Code (recomendado) o cualquier editor de código
 
-🎓 Conclusión
+## 🎓 Conclusión
 
 La aplicación SportyStyle cumple satisfactoriamente con todos los requisitos planteados para el caso de estudio:
 
-Logros alcanzados:
+## Logros alcanzados:
 
 ✅ Integración exitosa de autenticación con Auth0, delegando la gestión de sesiones al SDK.
 ✅ Implementación completa de selección de productos con persistencia temporal.
@@ -157,8 +140,7 @@ Logros alcanzados:
 ✅ Validaciones avanzadas en el formulario de pago, mejorando la experiencia del usuario.
 ✅ Aplicación de buenas prácticas de programación segura.
 
-
-Valor agregado:
+## Valor agregado:
 
 🎨 Diseño responsivo y atractivo.
 ⚡ Rendimiento optimizado con manipulación eficiente del DOM.
@@ -166,10 +148,10 @@ Valor agregado:
 
 SportyStyle demuestra competencias en desarrollo front-end moderno, integración de servicios de autenticación, manejo de almacenamiento web y aplicación de principios de seguridad, entregando una solución funcional, clara y alineada con los contenidos de la unidad.
 
-📝 Licencia
+## 📝 Licencia
 
 Este proyecto fue desarrollado con fines académicos como parte del Taller de Plataformas Web.
 
-👨‍💻 Autor
+## 👨‍💻 Autor
 
 Desarrollado como actividad práctica sumativa - Semana 6
